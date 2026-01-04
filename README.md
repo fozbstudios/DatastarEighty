@@ -1,0 +1,1 @@
+﻿Eighty (https://www.nuget.org/packages/Eighty) attributes for Datastar (https://www.nuget.org/packages/StarFederation.Datastar)
